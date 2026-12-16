@@ -1,6 +1,6 @@
 # Hi, I'm Mark
 
-I build AI agent plugins, game tools and small open-source libraries for .NET and JavaScript.
+I build AI agent plugins, game tools and small open-source libraries for .NET, python, TypeScript, and any language that seems opportune atm.
 
 - 🌐 Website: [markdavidrogers.com](https://www.markdavidrogers.com)
 - ⭐ Best known for [DotNetRandomNameGenerator](https://github.com/m4bwav/DotNetRandomNameGenerator), a random person and place name library built on US Census data
