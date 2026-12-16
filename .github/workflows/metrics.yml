@@ -9,10 +9,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: m4bwav
+          config_order: base.header, isocalendar, base.activity, base.community, base.repositories, languages, repositories, followup, lines, stars
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: America/Chicago
@@ -25,9 +26,9 @@ jobs:
           plugin_languages_ignored: html, css, shell, powershell, batchfile, dockerfile
           plugin_repositories: yes
           plugin_repositories_featured: DotNetRandomNameGenerator, sfxwright, DotNetJsonPrettyPrinter, get-title-at-url, pixelwright, polywright
-          plugin_notable: yes
           plugin_lines: yes
           plugin_followup: yes
+          plugin_followup_sections: user, repositories
           plugin_stars: yes
           plugin_stars_limit: 4
           plugin_isocalendar: yes
