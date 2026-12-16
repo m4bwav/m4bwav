@@ -25,9 +25,6 @@ jobs:
           plugin_languages_ignored: html, css, shell, powershell, batchfile, dockerfile
           plugin_repositories: yes
           plugin_repositories_featured: DotNetRandomNameGenerator, sfxwright, DotNetJsonPrettyPrinter, get-title-at-url, pixelwright, polywright
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: B
           plugin_notable: yes
           plugin_lines: yes
           plugin_followup: yes
