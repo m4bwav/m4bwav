@@ -9,7 +9,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@master
+      - uses: m4bwav/metrics@master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: m4bwav
@@ -18,8 +18,8 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: America/Chicago
           repositories_forks: no
-          repositories: 50
-          repositories_batch: 50
+          repositories: 150
+          repositories_batch: 40
           plugin_languages: yes
           plugin_languages_sections: most-used
           plugin_languages_details: bytes-size, percentage
